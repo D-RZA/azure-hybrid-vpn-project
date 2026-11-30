@@ -38,7 +38,7 @@ flowchart TB
     APPL <-->|"S2S IPsec / IKEv2"| GW
 ```
 
-The diagram is a logical view of the implemented design. It does not imply that BGP was operational or that every possible traffic path was tested.
+The diagram is a logical view of the implemented design.
 
 ## Addressing and key resources
 
